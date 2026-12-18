@@ -7,6 +7,7 @@ Requires=immich-redis.container immich-database.container
 Pod=immich.pod
 Image=ghcr.io/immich-app/immich-server:${IMMICH_VERSION}
 Volume=${UPLOAD_LOCATION}:/data:z
+Volume=immich-cache:/cache
 Volume=/etc/localtime:/etc/localtime:ro
 Environment=TZ=${TZ}
 Environment=DB_PASSWORD=${DB_PASSWORD}

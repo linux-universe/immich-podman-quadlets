@@ -4,8 +4,9 @@ Description=Immich Database
 [Container]
 #AutoUpdate=registry
 Pod=immich.pod
-#you may want to take a look at https://github.com/immich-app/base-images/pkgs/container/postgres for alternative versions. DO NOT UPGRADE BETWEEN MAJOR VERSIONS!
-Image=ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0
+#you may want to take a look at https://github.com/immich-app/base-images/pkgs/container/postgres for alternative versions
+# use ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade if you are upgrading from an older version
+Image=ghcr.io/immich-app/postgres:19-vectorchord1.5.0
 Environment=POSTGRES_PASSWORD=${DB_PASSWORD}
 Environment=POSTGRES_USER=postgres
 Environment=POSTGRES_DB=immich
